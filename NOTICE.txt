@@ -1,0 +1,11 @@
+Automated Artifacts Continued 1.2.5
+Mod reference: AutoArtifactsContd
+Original project, Blueprints, recipes and icon: Mastrmyrtr9
+https://github.com/Mastrmyrtr9/AutomatedArtifacts
+Continued fork: ItsJustAGameG
+https://github.com/ItsJustAGameG/AutomatedArtifactsContinued
+Modified on 2026-12-23. This independent Windows port updates the plugin
+identity, package paths, redirects, IoStore layout and distribution tooling.
+Licensed under the GNU General Public License version 3. See LICENSE.
+Corresponding sources and build instructions are in the fork at tag v1.2.5.
+AI assistance: OpenAI Codex for porting, testing, packaging and documentation.

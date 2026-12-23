@@ -1,2 +1,4 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+# Normalize text so Windows and Linux checkouts produce identical archives.
+* text=auto eol=lf
+*.uasset binary
+*.png binary

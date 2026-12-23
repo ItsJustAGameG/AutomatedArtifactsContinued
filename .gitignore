@@ -72,3 +72,10 @@ Plugins/*/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+__pycache__/
+*.py[cod]
+*.zip
+*.sav
+*.log
+.env*
+/dist/

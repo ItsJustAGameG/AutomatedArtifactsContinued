@@ -79,3 +79,10 @@ __pycache__/
 *.log
 .env*
 /dist/
+.venv/
+*.ucas
+*.utoc
+*.pak
+*.pem
+*.pfx
+*.key

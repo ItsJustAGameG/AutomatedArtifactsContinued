@@ -49,9 +49,18 @@ The three machines completed powered cycles in an isolated world using preloaded
 
 See [BUILDING.md](BUILDING.md) for reproduction steps, required build inputs, validation and future updates. The release transforms the pinned upstream Windows cook. It does not require an editor installation for this port. See [CHANGELOG.md](CHANGELOG.md) for the release history.
 
+## A note from the maintainer
+
+I love Automated Artifacts. For nearly six months, I kept hoping Mastrmyrtr9 would release an update for newer versions of Satisfactory. Eventually, I decided to take on the update myself with the help of OpenAI Codex.
+
+**AI disclosure** — I used Codex for 100% of this update, from diagnosing the compatibility issue to testing all three recipes and packaging the release. The mod itself uses no AI during gameplay.
+
+Codex generated the package conversion scripts, configuration and verification tools. It also helped with debugging, documentation, the Ficsit.app listing and release notes. This update adds no AI-generated artwork, audio or translations and makes no external network connections.
+
 ## Credits and license
 
-- **Mastrmyrtr9** created [Automated Artifacts](https://github.com/Mastrmyrtr9/AutomatedArtifacts), its Blueprints, production chains and icon.
-- **ItsJustAGameG** maintains [this independent fork](https://github.com/ItsJustAGameG/AutomatedArtifactsContinued). OpenAI Codex assisted with the port, scripts, tests, packaging and release text. The fork reuses the original icon and gameplay content. It adds no runtime AI or external network service.
+All credit for the original mod, its Blueprints, recipes and icon goes to [Mastrmyrtr9](https://github.com/Mastrmyrtr9/AutomatedArtifacts). Credit for the technical work of porting the mod to Satisfactory 1.2.6 goes to OpenAI Codex.
+
+[ItsJustAGameG](https://github.com/ItsJustAGameG/AutomatedArtifactsContinued) maintains this independent Windows fork.
 
 The mod and distribution tools are licensed under the [GNU General Public License v3.0](LICENSE). See [NOTICE.txt](NOTICE.txt). Satisfactory belongs to Coffee Stain Studios. This community mod is unaffiliated with the game developer.

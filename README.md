@@ -1,5 +1,9 @@
 # Automated Artifacts Continued
 
+[![Download Automated Artifacts Continued v1.2.5 for Windows (ZIP)](.github/download-windows.svg)](https://github.com/ItsJustAGameG/AutomatedArtifactsContinued/releases/download/v1.2.5/AutoArtifactsContd-1.2.5-Windows.zip)
+
+[Manual installation instructions](#manual-windows-installation) · Requires SML 3.12.1 or a compatible later 3.x release.
+
 Build a late-game production line for **Mercer Spheres** and **Somersloops**. This independent Windows continuation of [Mastrmyrtr9's Automated Artifacts](https://ficsit.app/mod/AutomatedArtifacts) keeps the original recipes and progression. Mod reference `AutoArtifactsContd`.
 
 ## Production at 100% clock speed
